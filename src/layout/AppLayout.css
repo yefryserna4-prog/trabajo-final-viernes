@@ -1,0 +1,65 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  margin-bottom: 40px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.sidebar a.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.sidebar a:hover {
+  background: #334155;
+  color: white;
+}
+
+.logout {
+  background: #ef4444;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.logout:hover {
+  background: #dc2626;
+}
+
+.content {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 40px;
+}
